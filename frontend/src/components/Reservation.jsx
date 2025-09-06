@@ -94,12 +94,12 @@ const Reservation = () => {
                   onChange={(e) => setPhone(e.target.value)}
                 />
               </div>
-              <button type="submit" onClick={handleReservation}>
-                RESERVE NOW{" "}
-                <span>
-                  <HiOutlineArrowNarrowRight />
-                </span>
-              </button>
+              <button type="submit">
+    RESERVE NOW{" "}
+    <span>
+      <HiOutlineArrowNarrowRight />
+    </span>
+  </button>
             </form>
           </div>
         </div>
